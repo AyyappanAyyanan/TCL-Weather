@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.ckpt
+.DS_Store

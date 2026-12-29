@@ -1,0 +1,18 @@
+{
+  "title": "itfa-torch: Intra-Token Feature Attention with Temporal-Context Conditioning (ITFA-TCI v0.6.5)",
+  "upload_type": "software",
+  "description": "Parameter-matched PyTorch library for multivariate time-series forecasting under missing-sensor bursts and distribution shifts.",
+  "creators": [
+    {
+      "name": "Ayyanan, Ayyappan",
+      "affiliation": "Sethu Institute of Technology"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "PyTorch",
+    "Time-Series Forecasting",
+    "Attention Mechanisms",
+    "Deep Learning"
+  ]
+}
